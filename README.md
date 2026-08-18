@@ -1,3 +1,5 @@
+
+
 # Learning to Self-Verify Makes Language Models Better Reasoners
 
 <p align="center">
@@ -90,6 +92,9 @@ pip install flash-attn --no-build-isolation
 ```bash
 pip install -e .
 ```
+
+> If you use one of the provided Docker images, you can install without dependencies: `pip install --no-deps -e .` (see [docker/README.md](./docker/README.md)).
+
 
 ## Training
 
